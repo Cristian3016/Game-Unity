@@ -5,9 +5,15 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
-    path: Assets/Pixel Adventure 1/Scenes/Level1.unity
+  - enabled: 0
+    path: Assets/_Game/Scenes/Level1.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/_Game/Scenes/Level1_Redesign.unity
+    guid: 54baec1172b0bae49a0617ba26c382b2
+  - enabled: 1
+    path: Assets/_Game/Scenes/Level2.unity
+    guid: 34083bd1a09010b4b8c54f756a52b20f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
