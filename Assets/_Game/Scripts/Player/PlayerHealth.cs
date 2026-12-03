@@ -5,6 +5,7 @@ public class PlayerHealth : MonoBehaviour
 {
     [SerializeField] private int maxLives = 3;
     [SerializeField] private float invulnerabilityTime = 1.5f;
+    [SerializeField] private GameOverUI gameOverUI;
 
     public int CurrentLives => GameManager.Instance != null
         ? GameManager.Instance.CurrentLives
@@ -76,6 +77,11 @@ public class PlayerHealth : MonoBehaviour
     private void GameOver()
     {
         Debug.Log("Game Over");
+
+        if (gameOverUI != null)
+        {
+            gameOverUI.Show();
+        }
 
         gameObject.SetActive(false);
     }
