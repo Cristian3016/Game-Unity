@@ -36,6 +36,13 @@ public class PlayerMove : MonoBehaviour
             horizontalInput = -1f;
         }
 
+        if (Time.timeScale == 0f)
+        {
+            jumpRequested = false;
+            jumpHeld = false;
+            return;
+        }
+
         if (Input.GetKeyDown(KeyCode.Space))
         {
             jumpRequested = true;
@@ -64,6 +71,11 @@ public class PlayerMove : MonoBehaviour
                 rb2D.linearVelocity.x,
                 jumpSpeed
             );
+
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayJump();
+            }
 
             isGrounded = false;
         }

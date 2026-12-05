@@ -22,6 +22,11 @@ public class FruitManager : MonoBehaviour
 
         CollectedFruits++;
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayFruitCollect();
+        }
+
         Debug.Log("Frutas: " + CollectedFruits + "/" + TotalFruits);
 
         if (AllFruitsCollected)

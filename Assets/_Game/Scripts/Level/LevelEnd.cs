@@ -33,6 +33,11 @@ public class LevelEnd : MonoBehaviour
 
         levelCompleted = true;
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayLevelComplete();
+        }
+
         Debug.Log("Nivel completado");
 
         SceneManager.LoadScene(nextLevelName);

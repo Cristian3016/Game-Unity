@@ -404,6 +404,7 @@ GameObject:
   - component: {fileID: 7663031121026859402}
   - component: {fileID: 2575440766386805193}
   - component: {fileID: 8794567184796911384}
+  - component: {fileID: 7345102500327960787}
   m_Layer: 5
   m_Name: MainMenuButton
   m_TagString: Untagged
@@ -525,6 +526,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &7345102500327960787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3938637225040643627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc05ad35cdfc51845a4309ee922bacc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &4076401038058145815
 GameObject:
   m_ObjectHideFlags: 0
@@ -674,6 +687,7 @@ GameObject:
   - component: {fileID: 3802935322500374441}
   - component: {fileID: 3155696497297724391}
   - component: {fileID: 2723446736284083623}
+  - component: {fileID: 3185724040184434067}
   m_Layer: 5
   m_Name: ExitButton
   m_TagString: Untagged
@@ -795,6 +809,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3185724040184434067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4137382118866246771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc05ad35cdfc51845a4309ee922bacc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound
 --- !u!1 &5453546687680047640
 GameObject:
   m_ObjectHideFlags: 0
@@ -1023,6 +1049,7 @@ GameObject:
   - component: {fileID: 8948811634447380895}
   - component: {fileID: 2246218540266355338}
   - component: {fileID: 8950601280705722593}
+  - component: {fileID: 1872284673576260536}
   m_Layer: 5
   m_Name: ResumeButton
   m_TagString: Untagged
@@ -1144,3 +1171,15 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1872284673576260536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021038756130862504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc05ad35cdfc51845a4309ee922bacc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSound

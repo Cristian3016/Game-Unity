@@ -32,7 +32,15 @@ public class PlayerHealth : MonoBehaviour
 
     public void SetCheckpoint(Vector2 position)
     {
+        if (spawnPosition == position)
+            return;
+
         spawnPosition = position;
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayCheckpoint();
+        }
 
         Debug.Log("Checkpoint activado");
     }
@@ -62,6 +70,11 @@ public class PlayerHealth : MonoBehaviour
             return;
         }
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayDamage();
+        }
+
         Respawn();
     }
 
@@ -77,6 +90,11 @@ public class PlayerHealth : MonoBehaviour
     private void GameOver()
     {
         Debug.Log("Game Over");
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayGameOver();
+        }
 
         if (gameOverUI != null)
         {
