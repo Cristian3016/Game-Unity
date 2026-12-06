@@ -27,7 +27,7 @@ public class FruitCollected : MonoBehaviour
             transform.GetChild(0).gameObject.SetActive(true);
         }
 
-        fruitManager.AllFruitsColleted();
+        fruitManager.AllFruitsColleted(transform.position);
 
         Destroy(gameObject, 0.5f);
     }
