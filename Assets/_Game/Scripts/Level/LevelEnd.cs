@@ -13,7 +13,8 @@ public class LevelEnd : MonoBehaviour
         if (levelCompleted || !collision.CompareTag("Player"))
             return;
 
-        if (GameManager.Instance == null || GameManager.Instance.IsGameOver)
+        if (GameManager.Instance == null ||
+            GameManager.Instance.IsGameOver)
             return;
 
         if (fruitManager == null || levelCompleteUI == null)
@@ -29,6 +30,11 @@ public class LevelEnd : MonoBehaviour
         }
 
         levelCompleted = true;
+
+        if (LevelMusicController.Instance != null)
+        {
+            LevelMusicController.Instance.StopMusic();
+        }
 
         if (AudioManager.Instance != null)
         {

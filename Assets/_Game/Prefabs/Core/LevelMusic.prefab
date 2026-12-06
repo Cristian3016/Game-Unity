@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4986919302856738302}
   - component: {fileID: 1943936221744314853}
+  - component: {fileID: 4804495676073228427}
   m_Layer: 0
   m_Name: LevelMusic
   m_TagString: Untagged
@@ -129,3 +130,15 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &4804495676073228427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2572509940070534080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e563933948e762445be654e8f597db81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelMusicController

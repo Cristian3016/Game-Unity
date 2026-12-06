@@ -64,6 +64,11 @@ public class PauseMenuUI : MonoBehaviour
         blinkTime = 0f;
         background.SetActive(true);
         Time.timeScale = 0f;
+
+        if (LevelMusicController.Instance != null)
+        {
+            LevelMusicController.Instance.PauseMusic();
+        }
     }
 
     public void ResumeGame()
@@ -71,6 +76,11 @@ public class PauseMenuUI : MonoBehaviour
         isPaused = false;
         background.SetActive(false);
         Time.timeScale = 1f;
+
+        if (LevelMusicController.Instance != null)
+        {
+            LevelMusicController.Instance.ResumeMusic();
+        }
     }
 
     public void ReturnToMainMenu()

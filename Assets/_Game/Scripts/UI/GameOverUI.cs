@@ -14,6 +14,11 @@ public class GameOverUI : MonoBehaviour
     {
         background.SetActive(true);
         Time.timeScale = 0f;
+
+        if (LevelMusicController.Instance != null)
+        {
+            LevelMusicController.Instance.StopMusic();
+        }
     }
 
     public void Hide()
