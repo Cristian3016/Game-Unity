@@ -1,9 +1,9 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class LevelEnd : MonoBehaviour
 {
     [SerializeField] private FruitManager fruitManager;
+    [SerializeField] private LevelCompleteUI levelCompleteUI;
     [SerializeField] private string nextLevelName = "Level2";
 
     private bool levelCompleted;
@@ -13,21 +13,18 @@ public class LevelEnd : MonoBehaviour
         if (levelCompleted || !collision.CompareTag("Player"))
             return;
 
-        if (fruitManager == null)
+        if (GameManager.Instance == null || GameManager.Instance.IsGameOver)
+            return;
+
+        if (fruitManager == null || levelCompleteUI == null)
         {
-            Debug.LogWarning("FruitManager no asignado.");
+            Debug.LogWarning("Referencias del nivel no asignadas.");
             return;
         }
 
         if (!fruitManager.AllFruitsCollected)
         {
             Debug.Log("Frutas pendientes: " + fruitManager.RemainingFruits);
-            return;
-        }
-
-        if (!Application.CanStreamedLevelBeLoaded(nextLevelName))
-        {
-            Debug.LogWarning("El siguiente nivel no está disponible.");
             return;
         }
 
@@ -38,8 +35,8 @@ public class LevelEnd : MonoBehaviour
             AudioManager.Instance.PlayLevelComplete();
         }
 
-        Debug.Log("Nivel completado");
+        levelCompleteUI.Show(fruitManager, nextLevelName);
 
-        SceneManager.LoadScene(nextLevelName);
+        Debug.Log("Nivel completado");
     }
 }
