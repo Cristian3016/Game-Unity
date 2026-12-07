@@ -1,0 +1,3601 @@
+fileFormatVersion: 2
+guid: 7d14bcdcdc6779a4f937af68ddabf17f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8467240585993521082
+    second: FrogQuestLogo_0
+  - first:
+      213: 4660633434447699218
+    second: FrogQuestLogo_1
+  - first:
+      213: 6959172761413395464
+    second: FrogQuestLogo_2
+  - first:
+      213: -315031215245099759
+    second: FrogQuestLogo_3
+  - first:
+      213: 6721265915851954055
+    second: FrogQuestLogo_4
+  - first:
+      213: -3422354514227037094
+    second: FrogQuestLogo_5
+  - first:
+      213: 960642698327125325
+    second: FrogQuestLogo_6
+  - first:
+      213: 216157501456403085
+    second: FrogQuestLogo_7
+  - first:
+      213: -4028090477425533926
+    second: FrogQuestLogo_8
+  - first:
+      213: -3563241034215984842
+    second: FrogQuestLogo_9
+  - first:
+      213: -5531250547563036962
+    second: FrogQuestLogo_10
+  - first:
+      213: 7935813793630003087
+    second: FrogQuestLogo_11
+  - first:
+      213: 7288389869011611098
+    second: FrogQuestLogo_12
+  - first:
+      213: -4142487093945746816
+    second: FrogQuestLogo_13
+  - first:
+      213: -117386327722655751
+    second: FrogQuestLogo_14
+  - first:
+      213: 6706628586144061592
+    second: FrogQuestLogo_15
+  - first:
+      213: -4594828097610466064
+    second: FrogQuestLogo_16
+  - first:
+      213: -188236657447734914
+    second: FrogQuestLogo_17
+  - first:
+      213: 3351975636580226267
+    second: FrogQuestLogo_18
+  - first:
+      213: -3969541597287297817
+    second: FrogQuestLogo_19
+  - first:
+      213: -8071444205794354377
+    second: FrogQuestLogo_20
+  - first:
+      213: -4263865018368129915
+    second: FrogQuestLogo_21
+  - first:
+      213: 1803309074936668347
+    second: FrogQuestLogo_22
+  - first:
+      213: -2086005996710397778
+    second: FrogQuestLogo_23
+  - first:
+      213: -468708687773508511
+    second: FrogQuestLogo_24
+  - first:
+      213: 6584987502373036196
+    second: FrogQuestLogo_25
+  - first:
+      213: 4897300300467641126
+    second: FrogQuestLogo_26
+  - first:
+      213: 7679522018434848337
+    second: FrogQuestLogo_27
+  - first:
+      213: -203754793445419618
+    second: FrogQuestLogo_28
+  - first:
+      213: 3386007987792295821
+    second: FrogQuestLogo_29
+  - first:
+      213: -3501653592070736887
+    second: FrogQuestLogo_30
+  - first:
+      213: 5551908000876165723
+    second: FrogQuestLogo_31
+  - first:
+      213: 882896154523192502
+    second: FrogQuestLogo_32
+  - first:
+      213: -1718434689749221164
+    second: FrogQuestLogo_33
+  - first:
+      213: 5140666928267612768
+    second: FrogQuestLogo_34
+  - first:
+      213: 3303177367678099505
+    second: FrogQuestLogo_35
+  - first:
+      213: -8188757305726143540
+    second: FrogQuestLogo_36
+  - first:
+      213: -2479931303386514121
+    second: FrogQuestLogo_37
+  - first:
+      213: -2853192724177977460
+    second: FrogQuestLogo_38
+  - first:
+      213: 3975439514099185506
+    second: FrogQuestLogo_39
+  - first:
+      213: 38737121593550710
+    second: FrogQuestLogo_40
+  - first:
+      213: 7237256177062051452
+    second: FrogQuestLogo_41
+  - first:
+      213: 3061678925378908986
+    second: FrogQuestLogo_42
+  - first:
+      213: -5725945204457100481
+    second: FrogQuestLogo_43
+  - first:
+      213: 2010811095245043639
+    second: FrogQuestLogo_44
+  - first:
+      213: 7117077110051947899
+    second: FrogQuestLogo_45
+  - first:
+      213: 4440309793730584241
+    second: FrogQuestLogo_46
+  - first:
+      213: 1536862904344588215
+    second: FrogQuestLogo_47
+  - first:
+      213: -3070759033478959540
+    second: FrogQuestLogo_48
+  - first:
+      213: -1662798851629101902
+    second: FrogQuestLogo_49
+  - first:
+      213: -8428563796413277751
+    second: FrogQuestLogo_50
+  - first:
+      213: -8724383940743421285
+    second: FrogQuestLogo_51
+  - first:
+      213: 4357635170482558967
+    second: FrogQuestLogo_52
+  - first:
+      213: -5541627110545856235
+    second: FrogQuestLogo_53
+  - first:
+      213: 7438997666476894966
+    second: FrogQuestLogo_54
+  - first:
+      213: -1080819999384025213
+    second: FrogQuestLogo_55
+  - first:
+      213: 696956426153309349
+    second: FrogQuestLogo_56
+  - first:
+      213: -3952077049671442380
+    second: FrogQuestLogo_57
+  - first:
+      213: -1041908641588347750
+    second: FrogQuestLogo_58
+  - first:
+      213: -1513412063523535044
+    second: FrogQuestLogo_59
+  - first:
+      213: 3237870553131574553
+    second: FrogQuestLogo_60
+  - first:
+      213: -5269749225542884550
+    second: FrogQuestLogo_61
+  - first:
+      213: 2075256580494379423
+    second: FrogQuestLogo_62
+  - first:
+      213: 2289180063898214913
+    second: FrogQuestLogo_63
+  - first:
+      213: -3801623188356872648
+    second: FrogQuestLogo_64
+  - first:
+      213: -2020635458667603653
+    second: FrogQuestLogo_65
+  - first:
+      213: -148592106139653964
+    second: FrogQuestLogo_66
+  - first:
+      213: 8026407679452051312
+    second: FrogQuestLogo_67
+  - first:
+      213: 4637241290621650324
+    second: FrogQuestLogo_68
+  - first:
+      213: 4690004384092440904
+    second: FrogQuestLogo_69
+  - first:
+      213: 2754204541835605724
+    second: FrogQuestLogo_70
+  - first:
+      213: 1253485740064262138
+    second: FrogQuestLogo_71
+  - first:
+      213: 7395792344579499574
+    second: FrogQuestLogo_72
+  - first:
+      213: 5770834005987503501
+    second: FrogQuestLogo_73
+  - first:
+      213: -7637804788848817392
+    second: FrogQuestLogo_74
+  - first:
+      213: 978882325851414617
+    second: FrogQuestLogo_75
+  - first:
+      213: -724340639217148579
+    second: FrogQuestLogo_76
+  - first:
+      213: 1628984821144572433
+    second: FrogQuestLogo_77
+  - first:
+      213: 4143392064733875354
+    second: FrogQuestLogo_78
+  - first:
+      213: 3180198786570716932
+    second: FrogQuestLogo_79
+  - first:
+      213: -518746371286024153
+    second: FrogQuestLogo_80
+  - first:
+      213: 3366124938339451572
+    second: FrogQuestLogo_81
+  - first:
+      213: 8583395978418166343
+    second: FrogQuestLogo_82
+  - first:
+      213: 5197194885273841265
+    second: FrogQuestLogo_83
+  - first:
+      213: -7516775929483834947
+    second: FrogQuestLogo_84
+  - first:
+      213: -8137464548172327061
+    second: FrogQuestLogo_85
+  - first:
+      213: 4694627311682178284
+    second: FrogQuestLogo_86
+  - first:
+      213: 7665447748710007171
+    second: FrogQuestLogo_87
+  - first:
+      213: -2639824897017242818
+    second: FrogQuestLogo_88
+  - first:
+      213: 5281265014806161474
+    second: FrogQuestLogo_89
+  - first:
+      213: -2596545532863171768
+    second: FrogQuestLogo_90
+  - first:
+      213: -5858178323112608002
+    second: FrogQuestLogo_91
+  - first:
+      213: -6226820393323830208
+    second: FrogQuestLogo_92
+  - first:
+      213: -6317611127083003449
+    second: FrogQuestLogo_93
+  - first:
+      213: -7389377876028432363
+    second: FrogQuestLogo_94
+  - first:
+      213: 1960909351314741975
+    second: FrogQuestLogo_95
+  - first:
+      213: -4903925340420052151
+    second: FrogQuestLogo_96
+  - first:
+      213: 7708008737465361704
+    second: FrogQuestLogo_97
+  - first:
+      213: 1119991428121574535
+    second: FrogQuestLogo_98
+  - first:
+      213: -6566621530240373171
+    second: FrogQuestLogo_99
+  - first:
+      213: 3763884507006525378
+    second: FrogQuestLogo_100
+  - first:
+      213: 5296937733064093106
+    second: FrogQuestLogo_101
+  - first:
+      213: -7159426748602902649
+    second: FrogQuestLogo_102
+  - first:
+      213: 4405279793111371154
+    second: FrogQuestLogo_103
+  - first:
+      213: -119160779116149084
+    second: FrogQuestLogo_104
+  - first:
+      213: -5740967962246930896
+    second: FrogQuestLogo_105
+  - first:
+      213: -8231818833059408496
+    second: FrogQuestLogo_106
+  - first:
+      213: 1068733313919348057
+    second: FrogQuestLogo_107
+  - first:
+      213: 6863756872172002131
+    second: FrogQuestLogo_108
+  - first:
+      213: 1363936155133527268
+    second: FrogQuestLogo_109
+  - first:
+      213: 5584850061798913626
+    second: FrogQuestLogo_110
+  - first:
+      213: -4621534145259065623
+    second: FrogQuestLogo_111
+  - first:
+      213: -7826688573880864319
+    second: FrogQuestLogo_112
+  - first:
+      213: 1623601116592313553
+    second: FrogQuestLogo_113
+  - first:
+      213: 6596033512951280362
+    second: FrogQuestLogo_114
+  - first:
+      213: 1851556733790153220
+    second: FrogQuestLogo_115
+  - first:
+      213: 887542093914281387
+    second: FrogQuestLogo_116
+  - first:
+      213: -726240651576829548
+    second: FrogQuestLogo_117
+  - first:
+      213: -9103071490014034032
+    second: FrogQuestLogo_118
+  - first:
+      213: -1372518284645833111
+    second: FrogQuestLogo_119
+  - first:
+      213: 4320596389884438977
+    second: FrogQuestLogo_120
+  - first:
+      213: -8371150626365938403
+    second: FrogQuestLogo_121
+  - first:
+      213: 7672671234130806407
+    second: FrogQuestLogo_122
+  - first:
+      213: -2005467084028707838
+    second: FrogQuestLogo_123
+  - first:
+      213: 734373855655001600
+    second: FrogQuestLogo_124
+  - first:
+      213: -5427061946484333595
+    second: FrogQuestLogo_125
+  - first:
+      213: 294323591531802587
+    second: FrogQuestLogo_126
+  - first:
+      213: 4701874823923696242
+    second: FrogQuestLogo_127
+  - first:
+      213: -3609885493604393020
+    second: FrogQuestLogo_128
+  - first:
+      213: 6521306315120540462
+    second: FrogQuestLogo_129
+  - first:
+      213: -3266220421407559372
+    second: FrogQuestLogo_130
+  - first:
+      213: 238830736217933261
+    second: FrogQuestLogo_131
+  - first:
+      213: -9217805183367796410
+    second: FrogQuestLogo_132
+  - first:
+      213: -8933966188587549685
+    second: FrogQuestLogo_133
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrogQuestLogo_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 658
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab70aeb937ea18570800000000000000
+      internalID: 8467240585993521082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 659
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d50906a65eda040800000000000000
+      internalID: 4660633434447699218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_2
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 661
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804ae9651c2f39060800000000000000
+      internalID: 6959172761413395464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_3
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 667
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11df72267c8c0abf0800000000000000
+      internalID: -315031215245099759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_4
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 683
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787db4b5dbbb64d50800000000000000
+      internalID: 6721265915851954055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_5
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 677
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cfa04a3ba5180d0800000000000000
+      internalID: -3422354514227037094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_6
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 691
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d6cd5c173e45d00800000000000000
+      internalID: 960642698327125325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_7
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 607
+        width: 82
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a48d13a12fff200800000000000000
+      internalID: 216157501456403085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_8
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 645
+        width: 234
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cdae17d095918c0800000000000000
+      internalID: -4028090477425533926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_9
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 659
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631f5728823dc8ec0800000000000000
+      internalID: -3563241034215984842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_10
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 681
+        width: 51
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edef1dcceec0d33b0800000000000000
+      internalID: -5531250547563036962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_11
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 689
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f16fc799ca12e60800000000000000
+      internalID: 7935813793630003087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_12
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 694
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add2ef668ff852560800000000000000
+      internalID: 7288389869011611098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_13
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 690
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a39b69fede286c0800000000000000
+      internalID: -4142487093945746816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_14
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 689
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff7a92c1c5fe5ef0800000000000000
+      internalID: -117386327722655751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_15
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 526
+        width: 231
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898d8957a2bb21d50800000000000000
+      internalID: 6706628586144061592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_16
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 675
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcb1fd8034eb30c0800000000000000
+      internalID: -4594828097610466064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_17
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 677
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71fe13e1cf336df0800000000000000
+      internalID: -188236657447734914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_18
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 697
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4d02af41c948e20800000000000000
+      internalID: 3351975636580226267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_19
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 690
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eccd84e2fa59e8c0800000000000000
+      internalID: -3969541597287297817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_20
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 683
+        width: 50
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b1e3952487cff80800000000000000
+      internalID: -8071444205794354377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 687
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58404f15b55b3d4c0800000000000000
+      internalID: -4263865018368129915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 651
+        width: 5
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0a6df9c04a60910800000000000000
+      internalID: 1803309074936668347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_23
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 669
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8fdbe19940d03e0800000000000000
+      internalID: -2086005996710397778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_24
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 659
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cde1a8eefce79f0800000000000000
+      internalID: -468708687773508511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_25
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 620
+        width: 83
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0e451ae33926b50800000000000000
+      internalID: 6584987502373036196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_26
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 578
+        width: 131
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b99cf1da4b6f340800000000000000
+      internalID: 4897300300467641126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_27
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 667
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15699918694239a60800000000000000
+      internalID: 7679522018434848337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_28
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 667
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95176b481e1c2df0800000000000000
+      internalID: -203754793445419618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_29
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 654
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87bef633548dfe20800000000000000
+      internalID: 3386007987792295821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_30
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 663
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904372e4c90a76fc0800000000000000
+      internalID: -3501653592070736887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_31
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 642
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a7fd959e65c0d40800000000000000
+      internalID: 5551908000876165723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_32
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 659
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcc9efef5da04c00800000000000000
+      internalID: 882896154523192502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_33
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 544
+        width: 284
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d00acb11c4e628e0800000000000000
+      internalID: -1718434689749221164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_34
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 666
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0625df7b551575740800000000000000
+      internalID: 5140666928267612768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_35
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 657
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130209e905e37dd20800000000000000
+      internalID: 3303177367678099505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_36
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 653
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3fe48cd90bb5e80800000000000000
+      internalID: -8188757305726143540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_37
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 651
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d764a6e93859dd0800000000000000
+      internalID: -2479931303386514121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_38
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 659
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f74af855c6768d0800000000000000
+      internalID: -2853192724177977460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_39
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 659
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267feefdc299b2730800000000000000
+      internalID: 3975439514099185506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_40
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 653
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6776434f43f998000800000000000000
+      internalID: 38737121593550710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_41
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 659
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ef84ef526ef6460800000000000000
+      internalID: 7237256177062051452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_42
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 658
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33728bd2c44d7a20800000000000000
+      internalID: 3061678925378908986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_43
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 130
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3babf48c2b5980b0800000000000000
+      internalID: -5725945204457100481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_44
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 81
+        width: 95
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7be729906d7eb10800000000000000
+      internalID: 2010811095245043639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_45
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 114
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75c5b77cefe4c260800000000000000
+      internalID: 7117077110051947899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_46
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bedffb4b362f9d30800000000000000
+      internalID: 4440309793730584241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_47
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 37
+        width: 82
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf2fe93ba8045510800000000000000
+      internalID: 1536862904344588215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_48
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 118
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e2aaabde87265d0800000000000000
+      internalID: -3070759033478959540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_49
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 90
+        width: 82
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc48bb114d8ce8e0800000000000000
+      internalID: -1662798851629101902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_50
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 118
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9911432e9b70b80800000000000000
+      internalID: -8428563796413277751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_51
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 91
+        width: 114
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92add79703cce680800000000000000
+      internalID: -8724383940743421285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_52
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 99
+        width: 130
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f79c5d891e697c30800000000000000
+      internalID: 4357635170482558967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_53
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 130
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5196d36f08f2813b0800000000000000
+      internalID: -5541627110545856235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_54
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 130
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faa053d6f0ac3760800000000000000
+      internalID: 7438997666476894966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_55
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 93
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387c39edfe72001f0800000000000000
+      internalID: -1080819999384025213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_56
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 69
+        width: 59
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a43bcc4d261ca900800000000000000
+      internalID: 696956426153309349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_57
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 114
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4302c51ccd66729c0800000000000000
+      internalID: -3952077049671442380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_58
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c77b95c956a81f0800000000000000
+      internalID: -1041908641588347750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_59
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 107
+        width: 84
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3783e22fb74ffae0800000000000000
+      internalID: -1513412063523535044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_60
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 79
+        width: 93
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915ea14fc1a3fec20800000000000000
+      internalID: 3237870553131574553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_61
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 127
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33602ceff61ed6b0800000000000000
+      internalID: -5269749225542884550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_62
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 130
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99c8226ddacccc10800000000000000
+      internalID: 2075256580494379423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_63
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 112
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1022f87b32dc4cf10800000000000000
+      internalID: 2289180063898214913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_64
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 134
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836c9102adbed3bc0800000000000000
+      internalID: -3801623188356872648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_65
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 126
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b391f8191c245f3e0800000000000000
+      internalID: -2020635458667603653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_66
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 115
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b86e19444810fdf0800000000000000
+      internalID: -148592106139653964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_67
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 110
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077f43c3247836f60800000000000000
+      internalID: 8026407679452051312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_68
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 87
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4950749726aca5040800000000000000
+      internalID: 4637241290621650324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_69
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 111
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849cadc732e361140800000000000000
+      internalID: 4690004384092440904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_70
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 122
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6f0ea3076e83620800000000000000
+      internalID: 2754204541835605724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_71
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 110
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af74c8ba3a6456110800000000000000
+      internalID: 1253485740064262138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_72
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 90
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636e63be3f123a660800000000000000
+      internalID: 7395792344579499574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_73
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 112
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d21a804fe161050800000000000000
+      internalID: 5770834005987503501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_74
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 116
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b83e8e201110690800000000000000
+      internalID: -7637804788848817392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_75
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 114
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950284df940b59d00800000000000000
+      internalID: 978882325851414617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_76
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 114
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d151fb600a2f5f0800000000000000
+      internalID: -724340639217148579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_77
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 108
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11253d860115b9610800000000000000
+      internalID: 1628984821144572433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_78
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 114
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c82a75129408930800000000000000
+      internalID: 4143392064733875354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_79
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 114
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4070dac62f5522c20800000000000000
+      internalID: 3180198786570716932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_80
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 37
+        width: 72
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72049fa7cea0dc8f0800000000000000
+      internalID: -518746371286024153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_81
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 116
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b28e430cc0e6be20800000000000000
+      internalID: 3366124938339451572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_82
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 108
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a91246a295e1770800000000000000
+      internalID: 8583395978418166343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_83
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 112
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e69355635202840800000000000000
+      internalID: 5197194885273841265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_84
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 100
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9c8e22e1c0fa790800000000000000
+      internalID: -7516775929483834947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_85
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b679ad98b1be11f80800000000000000
+      internalID: -8137464548172327061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_86
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 103
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecc9a1baaaa62140800000000000000
+      internalID: 4694627311682178284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_87
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 95
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3818d2a3d14216a60800000000000000
+      internalID: 7665447748710007171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_88
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 97
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b1e081e357d5bd0800000000000000
+      internalID: -2639824897017242818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_89
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 55
+        width: 56
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2482834bc82da4940800000000000000
+      internalID: 5281265014806161474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_90
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 98
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843309e489737fbd0800000000000000
+      internalID: -2596545532863171768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_91
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 85
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efebaf36ad193bea0800000000000000
+      internalID: -5858178323112608002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_92
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04466c7e7d3e599a0800000000000000
+      internalID: -6226820393323830208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_93
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 83
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1992de6265358a0800000000000000
+      internalID: -6317611127083003449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_94
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 83
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510e13ce8f7a37990800000000000000
+      internalID: -7389377876028432363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_95
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 104
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da5bd96aac863b10800000000000000
+      internalID: 1960909351314741975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_96
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 75
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94be93f82e1c1fbb0800000000000000
+      internalID: -4903925340420052151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_97
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 103
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825ea32ab1958fa60800000000000000
+      internalID: 7708008737465361704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_98
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 23
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c3ba815420b8f00800000000000000
+      internalID: 1119991428121574535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_99
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 93
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e279b728caed4a0800000000000000
+      internalID: -6566621530240373171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_100
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 92
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf58b764010c3430800000000000000
+      internalID: 3763884507006525378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_101
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 95
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bde5a8cdc0828940800000000000000
+      internalID: 5296937733064093106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_102
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 95
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787181eed4b94ac90800000000000000
+      internalID: -7159426748602902649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_103
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 95
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d0c94b1a2b22d30800000000000000
+      internalID: 4405279793111371154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_104
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a68f9917e7a85ef0800000000000000
+      internalID: -119160779116149084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_105
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 87
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e9f572e0cf350b0800000000000000
+      internalID: -5740967962246930896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_106
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 79
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0959f18a264b2cd80800000000000000
+      internalID: -8231818833059408496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_107
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 79
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95de9cf5947e4de00800000000000000
+      internalID: 1068733313919348057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_108
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 41
+        width: 57
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b557e6286f04f50800000000000000
+      internalID: 6863756872172002131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_109
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 41
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4cb07e4bcade210800000000000000
+      internalID: 1363936155133527268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_110
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 77
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56b7599a8f518d40800000000000000
+      internalID: 5584850061798913626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_111
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 81
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eeae7a4e230ddfb0800000000000000
+      internalID: -4621534145259065623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_112
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 83
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1f83aa534026390800000000000000
+      internalID: -7826688573880864319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_113
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d499630d90388610800000000000000
+      internalID: 1623601116592313553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_114
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 61
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae278026881d98b50800000000000000
+      internalID: 6596033512951280362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_115
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 77
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a6b071a0d02b910800000000000000
+      internalID: 1851556733790153220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_116
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba597fef4de215c00800000000000000
+      internalID: 887542093914281387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_117
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4999055a9ffdbe5f0800000000000000
+      internalID: -726240651576829548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_118
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 69
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0974ab0c5b46ba180800000000000000
+      internalID: -9103071490014034032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_119
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966e4fb54e5d3fce0800000000000000
+      internalID: -1372518284645833111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_120
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 67
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9a5ec6687d5fb30800000000000000
+      internalID: 4320596389884438977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_121
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d156b2a8bd2b3db80800000000000000
+      internalID: -8371150626365938403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_122
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 29
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78689bcf5ddca7a60800000000000000
+      internalID: 7672671234130806407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_123
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 47
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cfabfff462b24e0800000000000000
+      internalID: -2005467084028707838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_124
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 49
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e76ae7125013a00800000000000000
+      internalID: 734373855655001600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_125
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 33
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3e2c9d9e33fa4b0800000000000000
+      internalID: -5427061946484333595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_126
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf25424fb5a51400800000000000000
+      internalID: 294323591531802587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_127
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 51
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2720352ad3a604140800000000000000
+      internalID: 4701874823923696242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_128
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 42
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfdfd1054c17edc0800000000000000
+      internalID: -3609885493604393020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_129
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 37
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b7540da85508a50800000000000000
+      internalID: 6521306315120540462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_130
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 47
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43130e7f4dd0ca2d0800000000000000
+      internalID: -3266220421407559372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_131
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 40
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc507b90a4f705300800000000000000
+      internalID: 238830736217933261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_132
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 25
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649ab941607c31080800000000000000
+      internalID: -9217805183367796410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrogQuestLogo_133
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 15
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c73ede51d240480800000000000000
+      internalID: -8933966188587549685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrogQuestLogo_0: 8467240585993521082
+      FrogQuestLogo_1: 4660633434447699218
+      FrogQuestLogo_10: -5531250547563036962
+      FrogQuestLogo_100: 3763884507006525378
+      FrogQuestLogo_101: 5296937733064093106
+      FrogQuestLogo_102: -7159426748602902649
+      FrogQuestLogo_103: 4405279793111371154
+      FrogQuestLogo_104: -119160779116149084
+      FrogQuestLogo_105: -5740967962246930896
+      FrogQuestLogo_106: -8231818833059408496
+      FrogQuestLogo_107: 1068733313919348057
+      FrogQuestLogo_108: 6863756872172002131
+      FrogQuestLogo_109: 1363936155133527268
+      FrogQuestLogo_11: 7935813793630003087
+      FrogQuestLogo_110: 5584850061798913626
+      FrogQuestLogo_111: -4621534145259065623
+      FrogQuestLogo_112: -7826688573880864319
+      FrogQuestLogo_113: 1623601116592313553
+      FrogQuestLogo_114: 6596033512951280362
+      FrogQuestLogo_115: 1851556733790153220
+      FrogQuestLogo_116: 887542093914281387
+      FrogQuestLogo_117: -726240651576829548
+      FrogQuestLogo_118: -9103071490014034032
+      FrogQuestLogo_119: -1372518284645833111
+      FrogQuestLogo_12: 7288389869011611098
+      FrogQuestLogo_120: 4320596389884438977
+      FrogQuestLogo_121: -8371150626365938403
+      FrogQuestLogo_122: 7672671234130806407
+      FrogQuestLogo_123: -2005467084028707838
+      FrogQuestLogo_124: 734373855655001600
+      FrogQuestLogo_125: -5427061946484333595
+      FrogQuestLogo_126: 294323591531802587
+      FrogQuestLogo_127: 4701874823923696242
+      FrogQuestLogo_128: -3609885493604393020
+      FrogQuestLogo_129: 6521306315120540462
+      FrogQuestLogo_13: -4142487093945746816
+      FrogQuestLogo_130: -3266220421407559372
+      FrogQuestLogo_131: 238830736217933261
+      FrogQuestLogo_132: -9217805183367796410
+      FrogQuestLogo_133: -8933966188587549685
+      FrogQuestLogo_14: -117386327722655751
+      FrogQuestLogo_15: 6706628586144061592
+      FrogQuestLogo_16: -4594828097610466064
+      FrogQuestLogo_17: -188236657447734914
+      FrogQuestLogo_18: 3351975636580226267
+      FrogQuestLogo_19: -3969541597287297817
+      FrogQuestLogo_2: 6959172761413395464
+      FrogQuestLogo_20: -8071444205794354377
+      FrogQuestLogo_21: -4263865018368129915
+      FrogQuestLogo_22: 1803309074936668347
+      FrogQuestLogo_23: -2086005996710397778
+      FrogQuestLogo_24: -468708687773508511
+      FrogQuestLogo_25: 6584987502373036196
+      FrogQuestLogo_26: 4897300300467641126
+      FrogQuestLogo_27: 7679522018434848337
+      FrogQuestLogo_28: -203754793445419618
+      FrogQuestLogo_29: 3386007987792295821
+      FrogQuestLogo_3: -315031215245099759
+      FrogQuestLogo_30: -3501653592070736887
+      FrogQuestLogo_31: 5551908000876165723
+      FrogQuestLogo_32: 882896154523192502
+      FrogQuestLogo_33: -1718434689749221164
+      FrogQuestLogo_34: 5140666928267612768
+      FrogQuestLogo_35: 3303177367678099505
+      FrogQuestLogo_36: -8188757305726143540
+      FrogQuestLogo_37: -2479931303386514121
+      FrogQuestLogo_38: -2853192724177977460
+      FrogQuestLogo_39: 3975439514099185506
+      FrogQuestLogo_4: 6721265915851954055
+      FrogQuestLogo_40: 38737121593550710
+      FrogQuestLogo_41: 7237256177062051452
+      FrogQuestLogo_42: 3061678925378908986
+      FrogQuestLogo_43: -5725945204457100481
+      FrogQuestLogo_44: 2010811095245043639
+      FrogQuestLogo_45: 7117077110051947899
+      FrogQuestLogo_46: 4440309793730584241
+      FrogQuestLogo_47: 1536862904344588215
+      FrogQuestLogo_48: -3070759033478959540
+      FrogQuestLogo_49: -1662798851629101902
+      FrogQuestLogo_5: -3422354514227037094
+      FrogQuestLogo_50: -8428563796413277751
+      FrogQuestLogo_51: -8724383940743421285
+      FrogQuestLogo_52: 4357635170482558967
+      FrogQuestLogo_53: -5541627110545856235
+      FrogQuestLogo_54: 7438997666476894966
+      FrogQuestLogo_55: -1080819999384025213
+      FrogQuestLogo_56: 696956426153309349
+      FrogQuestLogo_57: -3952077049671442380
+      FrogQuestLogo_58: -1041908641588347750
+      FrogQuestLogo_59: -1513412063523535044
+      FrogQuestLogo_6: 960642698327125325
+      FrogQuestLogo_60: 3237870553131574553
+      FrogQuestLogo_61: -5269749225542884550
+      FrogQuestLogo_62: 2075256580494379423
+      FrogQuestLogo_63: 2289180063898214913
+      FrogQuestLogo_64: -3801623188356872648
+      FrogQuestLogo_65: -2020635458667603653
+      FrogQuestLogo_66: -148592106139653964
+      FrogQuestLogo_67: 8026407679452051312
+      FrogQuestLogo_68: 4637241290621650324
+      FrogQuestLogo_69: 4690004384092440904
+      FrogQuestLogo_7: 216157501456403085
+      FrogQuestLogo_70: 2754204541835605724
+      FrogQuestLogo_71: 1253485740064262138
+      FrogQuestLogo_72: 7395792344579499574
+      FrogQuestLogo_73: 5770834005987503501
+      FrogQuestLogo_74: -7637804788848817392
+      FrogQuestLogo_75: 978882325851414617
+      FrogQuestLogo_76: -724340639217148579
+      FrogQuestLogo_77: 1628984821144572433
+      FrogQuestLogo_78: 4143392064733875354
+      FrogQuestLogo_79: 3180198786570716932
+      FrogQuestLogo_8: -4028090477425533926
+      FrogQuestLogo_80: -518746371286024153
+      FrogQuestLogo_81: 3366124938339451572
+      FrogQuestLogo_82: 8583395978418166343
+      FrogQuestLogo_83: 5197194885273841265
+      FrogQuestLogo_84: -7516775929483834947
+      FrogQuestLogo_85: -8137464548172327061
+      FrogQuestLogo_86: 4694627311682178284
+      FrogQuestLogo_87: 7665447748710007171
+      FrogQuestLogo_88: -2639824897017242818
+      FrogQuestLogo_89: 5281265014806161474
+      FrogQuestLogo_9: -3563241034215984842
+      FrogQuestLogo_90: -2596545532863171768
+      FrogQuestLogo_91: -5858178323112608002
+      FrogQuestLogo_92: -6226820393323830208
+      FrogQuestLogo_93: -6317611127083003449
+      FrogQuestLogo_94: -7389377876028432363
+      FrogQuestLogo_95: 1960909351314741975
+      FrogQuestLogo_96: -4903925340420052151
+      FrogQuestLogo_97: 7708008737465361704
+      FrogQuestLogo_98: 1119991428121574535
+      FrogQuestLogo_99: -6566621530240373171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

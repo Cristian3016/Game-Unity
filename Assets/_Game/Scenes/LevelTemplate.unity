@@ -5137,7 +5137,7 @@ PrefabInstance:
     - target: {fileID: 1918224031134233607, guid: d5933f54f7db7b34bbd4d8057c842a1e, type: 3}
       propertyPath: fruitManager
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2084533464}
     - target: {fileID: 2514053870934103496, guid: d5933f54f7db7b34bbd4d8057c842a1e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
