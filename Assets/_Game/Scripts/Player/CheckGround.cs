@@ -1,38 +1,50 @@
-using System.Collections.Generic;
 using UnityEngine;
 
 public class CheckGround : MonoBehaviour
 {
     [SerializeField] private LayerMask groundLayer;
 
+    [SerializeField, Range(0.1f, 1f)]
+    private float minimumGroundNormal = 0.75f;
+
     public static bool isGrounded;
 
-    private readonly HashSet<Collider2D> groundContacts = new();
+    private Rigidbody2D rb2D;
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    private readonly ContactPoint2D[] contacts =
+        new ContactPoint2D[32];
+
+    private void Awake()
     {
-        if (collision.isTrigger)
-            return;
-
-        if ((groundLayer.value & (1 << collision.gameObject.layer)) == 0)
-            return;
-
-        groundContacts.Add(collision);
-
-        isGrounded = groundContacts.Count > 0;
+        rb2D = GetComponentInParent<Rigidbody2D>();
     }
 
-    private void OnTriggerExit2D(Collider2D collision)
+    private void FixedUpdate()
     {
-        groundContacts.Remove(collision);
+        isGrounded = false;
 
-        isGrounded = groundContacts.Count > 0;
+        if (rb2D == null || rb2D.linearVelocity.y > 0.05f)
+            return;
+
+        ContactFilter2D filter = new ContactFilter2D();
+
+        filter.SetLayerMask(groundLayer);
+        filter.useTriggers = false;
+
+        int count = rb2D.GetContacts(filter, contacts);
+
+        for (int i = 0; i < count; i++)
+        {
+            if (contacts[i].normal.y >= minimumGroundNormal)
+            {
+                isGrounded = true;
+                break;
+            }
+        }
     }
 
     private void OnDisable()
     {
-        groundContacts.Clear();
-
         isGrounded = false;
     }
 }

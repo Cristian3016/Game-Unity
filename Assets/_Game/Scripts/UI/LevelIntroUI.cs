@@ -12,6 +12,11 @@ public class LevelIntroUI : MonoBehaviour
 
     private void Start()
     {
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.RegisterLevelStart();
+        }
+
         levelNumberText.text = $"LEVEL {levelNumber:00}";
         levelNameText.text = levelName;
 
