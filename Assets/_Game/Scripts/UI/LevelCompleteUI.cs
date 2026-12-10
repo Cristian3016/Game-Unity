@@ -64,6 +64,11 @@ public class LevelCompleteUI : MonoBehaviour
             return;
         }
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.StopAllSounds();
+        }
+
         Time.timeScale = 1f;
 
         SceneManager.LoadScene(nextLevelName);
@@ -71,6 +76,11 @@ public class LevelCompleteUI : MonoBehaviour
 
     public void MainMenu()
     {
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.StopAllSounds();
+        }
+
         Time.timeScale = 1f;
 
         SceneManager.LoadScene("MainMenu");

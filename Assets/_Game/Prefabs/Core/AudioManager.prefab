@@ -48,7 +48,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 0.6
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -147,6 +147,6 @@ MonoBehaviour:
   fruitCollect: {fileID: 8300000, guid: a1ab25dbb2aff48419845c7619ce70ff, type: 3}
   damage: {fileID: 8300000, guid: 68a3aaed343c169458af91f070533242, type: 3}
   checkpoint: {fileID: 8300000, guid: d7ef3443838665545b42b9a7f7332b31, type: 3}
-  levelComplete: {fileID: 8300000, guid: 11bf20581c0371c4a8565381af1914a7, type: 3}
-  gameOver: {fileID: 8300000, guid: 38ff9bedb7e89bc45b7d1b2b2730259a, type: 3}
+  levelComplete: {fileID: 8300000, guid: 86a3b9a4c37a8164d807e5550447f679, type: 3}
+  gameOver: {fileID: 8300000, guid: 79a12b08ca00c184291e629261b556f1, type: 3}
   buttonClick: {fileID: 8300000, guid: b0b3027594c61df4d92c253d9da1bccd, type: 3}

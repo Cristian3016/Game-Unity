@@ -15,8 +15,8 @@ EditorBuildSettings:
     path: Assets/_Game/Scenes/Level1_Redesign.unity
     guid: 54baec1172b0bae49a0617ba26c382b2
   - enabled: 1
-    path: Assets/_Game/Scenes/Level2.unity
-    guid: 34083bd1a09010b4b8c54f756a52b20f
+    path: Assets/_Game/Scenes/Level2_Redesign.unity
+    guid: 50a9d96a68df0714fa5d9fc04d24c58b
   - enabled: 1
     path: Assets/_Game/Scenes/Victory.unity
     guid: 1dd31dc20b129ae4199e74a1cd1074b4

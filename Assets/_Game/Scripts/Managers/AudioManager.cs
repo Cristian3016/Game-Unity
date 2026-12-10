@@ -74,4 +74,12 @@ public class AudioManager : MonoBehaviour
     {
         PlaySound(buttonClick);
     }
+
+    public void StopAllSounds()
+    {
+        if (sfxSource != null)
+        {
+            sfxSource.Stop();
+        }
+    }
 }
