@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 9069917371974994496}
   - component: {fileID: 3377972746975509976}
   - component: {fileID: 7437476083995183995}
+  - component: {fileID: 8140432851993018718}
   m_Layer: 0
   m_Name: Pineapple
   m_TagString: Untagged
@@ -27,7 +28,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3295723315353015099}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.932, y: -0.397, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -146,7 +147,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -162,6 +163,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.120798334, y: 0.17040415}
   m_EdgeRadius: 0
+--- !u!114 &8140432851993018718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3295723315353015099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8949cbcf488127441910a40f6a25c31e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FruitCollected
 --- !u!1 &7130403465628347287
 GameObject:
   m_ObjectHideFlags: 0
@@ -189,7 +202,7 @@ Transform:
   m_GameObject: {fileID: 7130403465628347287}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.0397904, y: 0.3633234, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

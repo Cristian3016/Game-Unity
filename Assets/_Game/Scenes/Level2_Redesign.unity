@@ -6330,6 +6330,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2084533464}
     - target: {fileID: 155870191107400993, guid: 8eca75a44658d1d43b934df9bc8771f6, type: 3}
+      propertyPath: nextLevelName
+      value: Level3_Redesign
+      objectReference: {fileID: 0}
+    - target: {fileID: 155870191107400993, guid: 8eca75a44658d1d43b934df9bc8771f6, type: 3}
       propertyPath: levelCompleteUI
       value: 
       objectReference: {fileID: 78962437}
